@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block title %}Ejercicios - Regresión Lineal{% endblock %}
+
+{% block content %}
+<article class="chapter">
+    <h1>Ejercicios Progresivos</h1>
+    
+    <section class="exercise">
+        <h2>Nivel 1: Implementación Básica</h2>
+        <h3>Ejercicio 1.1: Función de Costo MSE</h3>
+        <p><strong>Implementa</strong> la función de costo MSE en tu lenguaje preferido.</p>
+        <div class="code-example">
+            <pre><code>def costo_mse(omega, x, T):
+    """Calcula el Error Cuadrático Medio"""
+    y_pred = omega * x
+    return np.mean((y_pred - T)**2)</code></pre>
+        </div>
+        <p><strong>Verificación</strong>: Para los datos del ejemplo con ω = 0.71, deberías obtener un costo menor que con ω = 0.1.</p>
+    </section>
+
+    <section class="exercise">
+        <h2>Nivel 2: Variaciones y Análisis</h2>
+        <h3>Ejercicio 2.1: Diferentes tasas de aprendizaje</h3>
+        <p><strong>Entrena</strong> el modelo con α = 0.0001, 0.001, 0.01, 0.1</p>
+        <ul>
+            <li>Grafica el costo vs. iteraciones para cada caso</li>
+            <li>¿Qué pasa si α es muy grande? ¿Y si es muy pequeño?</li>
+        </ul>
+    </section>
+
+    <section class="exercise">
+        <h2>Nivel 3: Retos Avanzados</h2>
+        <h3>Ejercicio 3.1: Regresión con sesgo</h3>
+        <p><strong>Implementa</strong> regresión con término de sesgo: y = ω₁*x + ω₀</p>
+        <ul>
+            <li>Calcula las derivadas parciales</li>
+            <li>Actualiza ambos parámetros simultáneamente</li>
+            <li>¿Es mejor que sin sesgo?</li>
+        </ul>
+    </section>
+</article>
+{% endblock %}
